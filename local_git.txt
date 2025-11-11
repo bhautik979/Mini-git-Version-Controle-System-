@@ -1,0 +1,49 @@
+Install git Blame,git autoconfig extention 
+
+Setup of local git
+
+///////*** git config --global: Modifies Git's global config file (~/.gitconfig) for all repositories on your system. ***///////
+
+git config --global user.name "name"
+git config --global user.email "hello@gmail.com"  Both are setting globally so every file not ask for this if you run on others computer so make sure that you change your name and email
+git config --global core.editor "code --wait"   //set default editor as vs code
+git config --global core.autocrlf
+git config --global -e    //watch all configuration of .gitconfig global file in vs code
+
+
+U- untracked file
+A- added to staging area
+C- commited
+
+
+Command need to know
+git log --oneline  //check all previous log
+git status -s      //check current status of staged and unstaged files
+git reset --hard HEAD~1  //means go to previous 1 state, if write 2 then go to 2 previous stage.
+Flow:
+1) initialize git repositories  (Making git available to your project)
+  //Initialy all file are untrackd stage means git dosen't know that this file is exist as of now there 
+2) add files to staging area means now git tracke the file that here is that file which i have to make tracke
+3) commite create a check point for staging files.
+            Adding file
+            staging file    //single file no picture le, pachi modify karu to pachu picture levu pade
+            commite file    //aakha folder structure no picture le
+
+Scenario: if i am creating 4 version of button then
+1) create first version and stage it and commite it
+2) now modify only color file and stage only color file and commite whole folder
+3) same for version 3
+
+first initialize git  then   make stage file to take snapsort
+                                 Now two option:
+                        1)commite               2) make change in file
+                        take snapsort of           this just inform that we modified file
+                        whole folder of            ans also sow previous file till we not save the 
+                        currunt stage              currunt modified file to staging area. after inserting 
+                                                   modified file to staging area we not get previous file if we 
+                                                   not create a copy of that by commiting it.
+
+
+Working of actual git from screatch
+1) initialize git will create one .mygit folder which contain all subfolder like branches,Hooks,info,Objects,Ref this all are blueprint of git
+2)
