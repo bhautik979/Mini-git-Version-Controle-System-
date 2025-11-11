@@ -7,8 +7,6 @@ now run make command
 
 > A simplified version control system built in C++ that mimics the basic functionality of Git.
 
-**⚠️ Important:** 1) Before implementing the `checkout` command to complete the project, 
-                 make sure to back up your entire project folder to prevent data loss.
 ---
 
 ## Implemented Functionalities
